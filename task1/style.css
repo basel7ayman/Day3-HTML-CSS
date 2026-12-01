@@ -1,0 +1,167 @@
+* {
+  padding: 0;
+  margin: 0%;
+  /* box-sizing: border-box; */
+}
+body {
+  background-color: #f5f0ea;
+  max-width: 97.5%;
+}
+.icon {
+  float: left;
+}
+.header {
+  margin-top: 15px;
+}
+.icon img {
+  width: 50px;
+  margin: 0 20px;
+}
+.title {
+  float: left;
+  width: 50%;
+}
+.title h1 {
+  font-size: 42px;
+}
+
+.leftSection {
+  float: right;
+  width: 20%;
+  margin-right: 20px;
+  margin-top: 10px;
+}
+.leftSection h4 {
+  border-left: 2px black solid;
+  font-size: 20px;
+  text-align: right;
+}
+.clear {
+  clear: both;
+}
+.nav {
+  margin: 25px 0px;
+  width: 103%;
+  position: relative;
+  border-bottom: 53px #784e30 solid;
+}
+.nav ul {
+  background-color: #302b26;
+  list-style: none;
+  position: absolute;
+  width: 100%;
+  height: 20px;
+  padding: 15px;
+}
+.nav li {
+  float: left;
+}
+.nav a {
+  color: #f5f0ea;
+  background-color: #302b26;
+  padding: 15px;
+  text-decoration: none;
+}
+.nav li.active a {
+  background: #784e30;
+}
+
+.content {
+  padding: 30px 40px 26px;
+}
+
+.article {
+  float: left;
+  width: 800px;
+}
+
+.article-image {
+  float: left;
+  width: 370px;
+  height: 390px;
+  overflow: hidden;
+}
+
+.article-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-text {
+  float: left;
+  width: 400px;
+  margin-left: 30px;
+}
+
+.article-title {
+  font-size: 2.1rem;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #1f1a14;
+  margin-top: 2px;
+}
+
+.byline {
+  font-size: 1rem;
+  padding-bottom: 12px;
+  margin: 8px 0 16px;
+  border-bottom: 1px solid #2b2520;
+}
+
+.article-text p {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+
+.sidebar {
+  float: right;
+  width: 290px;
+  padding-left: 20px;
+  border-left: 1px solid #8b5a3c;
+}
+
+.sidebar-title {
+  background: #8b5a3c;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: normal;
+  padding: 14px 30px;
+  margin-bottom: 20px;
+}
+
+.related-list {
+  list-style: none;
+}
+
+.related-list li {
+  padding: 10px 0;
+}
+
+.related-list img {
+  float: left;
+  width: 125px;
+  height: 93px;
+  object-fit: cover;
+}
+
+.related-list p {
+  display: block;
+  float: left;
+  width: 130px;
+  margin-left: 20px;
+  margin-top: 16px;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.footer {
+  /* float: left; */
+  margin-top: 20px;
+  width: 99.58%;
+  background: #2f2a25;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 20px;
+  font-size: 0.95rem;
+}

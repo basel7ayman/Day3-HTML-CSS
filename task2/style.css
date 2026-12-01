@@ -1,0 +1,120 @@
+/* !General part */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  scroll-behavior: smooth;
+}
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* !Main part */
+
+.main {
+  width: 100%;
+  height: 95vh;
+  margin-top: 1%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: yellow solid 5px;
+  border-radius: 4%;
+  padding: 15px;
+  background: radial-gradient(ellipse at center, white 30%, aquamarine 100%);
+  box-shadow: 12px 12px 12px rgba(208, 0, 255, 0.7);
+  transition: transform 3s ease;
+}
+.main:hover {
+  transform: skew(10deg, 0deg);
+  transition: transform 3s ease;
+}
+
+/* !Article part */
+
+.article {
+  width: 35%;
+  border: #000 5px solid;
+  border-radius: 3%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background: radial-gradient(ellipse at center, white 40%, lime 100%);
+}
+.article:hover p {
+  text-decoration: underline;
+}
+.p {
+  width: 28%;
+  text-align: center;
+}
+.p p {
+  padding: 0 5px;
+  margin-top: 5px;
+  font-size: 20px;
+}
+.line {
+  border-right: orange 3px solid;
+  margin: 12px 0;
+}
+.margin {
+  padding-top: 10px;
+}
+.p2 p {
+  background-color: red;
+  display: inline;
+  font-size: 1.3rem;
+}
+.p2:hover p {
+  background: linear-gradient(to bottom, red, yellow);
+}
+.p2:active p {
+  background: linear-gradient(to bottom, darkgreen, darkgreen);
+  display: inline;
+  font-size: 1.3rem;
+}
+
+/* !Gallery part */
+
+.gallery {
+  width: 63%;
+  display: flex;
+  border: blue 5px solid;
+  border-radius: 3%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: radial-gradient(ellipse at center, white 20%, aquamarine 100%);
+}
+.img {
+  width: 25%;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img img {
+  width: 130px;
+  border: blue 3px solid;
+  border-radius: 2%;
+  box-shadow: 3px 3px 7px rgba(208, 0, 255, 0.85);
+  transform: scale(1);
+  transition: transform 2s ease;
+}
+img:hover {
+  transform: scale(1.2);
+  transition: transform 2s ease;
+}
+.img:active img {
+  transform: scale(2.5);
+  z-index: 1000;
+}
+.main:has(.img:active, .gallery:active, .p2:active) {
+  transform: scale(0.7);
+  transition: transform 3s ease;
+}
